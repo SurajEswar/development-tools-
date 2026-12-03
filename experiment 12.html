@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Food Paradise Restaurant</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+}
+
+/* Header */
+header {
+    background: #8b0000;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.logo {
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin: 10px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* Navigation */
+nav {
+    background: #333;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Welcome */
+.welcome {
+    text-align: center;
+    padding: 45px 20px;
+    background: #ffe4c4;
+}
+
+.welcome h2 {
+    color: #8b0000;
+    margin-bottom: 15px;
+}
+
+/* Sections */
+section {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #8b0000;
+    margin-bottom: 25px;
+}
+
+/* Food Menu */
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.food {
+    background: white;
+    width: 240px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #ccc;
+    padding-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.food:hover {
+    transform: translateY(-5px);
+}
+
+.food img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.food h3 {
+    margin: 12px;
+}
+
+.food p {
+    margin: 8px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+/* Customer Reviews */
+.review {
+    background: #ffe4c4;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.stars {
+    color: orange;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Online Delivery */
+.delivery {
+    background: #fff0dc;
+    padding: 40px 20px;
+}
+
+.order-btn {
+    display: inline-block;
+    background: green;
+    color: white;
+    padding: 14px 30px;
+    font-size: 17px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.order-btn:hover {
+    background: darkgreen;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+@media(max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .food {
+        width: 90%;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Restaurant Logo and Name -->
+<header>
+
+    <div class="logo">
+
+        <svg width="120" height="120"
+             viewBox="0 0 120 120"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <!-- Outer Circle -->
+            <circle cx="60" cy="60" r="55"
+                    fill="#fff8f0"
+                    stroke="#ffd700"
+                    stroke-width="5"/>
+
+            <!-- Plate -->
+            <circle cx="60" cy="60" r="34"
+                    fill="none"
+                    stroke="#8b0000"
+                    stroke-width="5"/>
+
+            <circle cx="60" cy="60" r="25"
+                    fill="none"
+                    stroke="#8b0000"
+                    stroke-width="2"/>
+
+            <!-- Fork -->
+            <path d="M35 20 V45 M29 20 V35
+                     M35 20 V35 M41 20 V35
+                     M35 45 V95"
+                  stroke="#8b0000"
+                  stroke-width="3"
+                  fill="none"
+                  stroke-linecap="round"/>
+
+            <!-- Spoon -->
+            <ellipse cx="87" cy="30"
+                     rx="7" ry="12"
+                     fill="#8b0000"/>
+
+            <path d="M87 42 V95"
+                  stroke="#8b0000"
+                  stroke-width="4"
+                  stroke-linecap="round"/>
+
+        </svg>
+
+    </div>
+
+    <h1>Food Paradise Restaurant</h1>
+    <p>Delicious Food, Happy Moments!</p>
+
+</header>
+
+<!-- Navigation Bar -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#delivery">Delivery</a>
+</nav>
+
+<!-- Home Section -->
+<div class="welcome" id="home">
+
+    <h2>Welcome to Food Paradise!</h2>
+
+    <p>
+        Enjoy fresh, tasty and delicious food
+        with your family and friends.
+    </p>
+
+</div>
+
+<!-- Restaurant Menu -->
+<section id="menu">
+
+    <h2>Our Restaurant Menu</h2>
+
+    <div class="menu">
+
+        <!-- Pizza -->
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500"
+                 alt="Cheese Pizza">
+
+            <h3>Cheese Pizza</h3>
+            <p>Delicious cheesy pizza.</p>
+            <p class="price">₹199</p>
+
+        </div>
+
+        <!-- Burger -->
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+                 alt="Chicken Burger">
+
+            <h3>Chicken Burger</h3>
+            <p>Fresh and crispy burger.</p>
+            <p class="price">₹129</p>
+
+        </div>
+
+        <!-- Biryani -->
+        <div class="food">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREFNpLT3mZ0IjC7XY5hLLz8Kx_PQ2CkXg7GfbNZkFpeiA3j9F_UyuiUZWc&s=10"
+                 alt="Chicken Biryani">
+
+            <h3>Chicken Biryani</h3>
+            <p>Hot and spicy dum biryani.</p>
+            <p class="price">₹180</p>
+
+        </div>
+
+        <!-- Dosa -->
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=500"
+                 alt="Masala Dosa">
+
+            <h3>Masala Dosa</h3>
+            <p>Crispy dosa with chutney.</p>
+            <p class="price">₹80</p>
+
+        </div>
+
+        <!-- Dessert -->
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500"
+                 alt="Chocolate Dessert">
+
+            <h3>Chocolate Dessert</h3>
+            <p>Sweet and delicious dessert.</p>
+            <p class="price">₹99</p>
+
+        </div>
+
+        <!-- Salad -->
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500"
+                 alt="Fresh Salad">
+
+            <h3>Fresh Salad</h3>
+            <p>Healthy and fresh vegetables.</p>
+            <p class="price">₹120</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Customer Reviews -->
+<section id="reviews">
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review">
+
+        <div class="stars">★★★★★</div>
+
+        <p>"Excellent food and amazing taste!"</p>
+
+        <h4>- Rahul</h4>
+
+    </div>
+
+    <div class="review">
+
+        <div class="stars">★★★★☆</div>
+
+        <p>"Good service and reasonable prices."</p>
+
+        <h4>- Priya</h4>
+
+    </div>
+
+    <div class="review">
+
+        <div class="stars">★★★★★</div>
+
+        <p>"Best restaurant for family dining."</p>
+
+        <h4>- Arjun</h4>
+
+    </div>
+
+</section>
+
+<!-- Online Food Delivery -->
+<section class="delivery" id="delivery">
+
+    <h2>Online Food Delivery</h2>
+
+    <p>Order your favourite food from home!</p>
+
+    <a href="https://www.swiggy.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="order-btn">
+
+        Order Now
+
+    </a>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <h3>Food Paradise Restaurant</h3>
+
+    <p>Contact: 9876543210</p>
+
+    <p>Location: Vijayawada, Andhra Pradesh</p>
+
+    <p>© 2026 Food Paradise. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
